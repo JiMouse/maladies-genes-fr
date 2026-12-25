@@ -17,6 +17,8 @@ CAS = [
     ('choix ambigu signalé', 'autres' in M['115700'], True),
     ('réserve', next(p['reserve'] for p in b['genes']['BRCA1'] if p['mim'] == '604370'), 'susceptibilité'),
     ('MIM sans gène chez le NCBI', M['268000']['nom'], 'Rétinite pigmentaire'),
+    ('sans MIM, par Mondo', b['mondo']['MONDO:0018801']['nom'], 'Absence congénitale bilatérale des canaux déférents'),
+    ('sans MIM ni fiche Orphanet', b['mondo']['MONDO:0800395']['nom'], 'Rétinopathie associée à PRPF31'),
     ('chiffres romains', traduire('mitochondrial complex 2 deficiency, nuclear type 3', MODELES),
      'Déficit en complexe II mitochondrial, type nucléaire 3'),
     ('modèle appliqué à un nouveau numéro', traduire('retinitis pigmentosa 150', MODELES), 'Rétinite pigmentaire 150'),

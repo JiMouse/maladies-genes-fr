@@ -73,11 +73,12 @@ def lire_orphanet(langue):
 
 
 def lire_genes_orphanet():
-    """HGNC -> codes ORPHA dont une variation germinale du gène est causale."""
-    out = collections.defaultdict(list)
+    """HGNC -> codes ORPHA dont une variation germinale du gène est causale, et tous les codes reliés à un gène."""
+    out, relies = collections.defaultdict(list), set()
     for _, d in ET.iterparse(SRC / 'en_product6.xml'):
         if d.tag != 'Disorder' or d.find('DisorderGeneAssociationList') is None:
             continue
+        relies.add(d.findtext('OrphaCode'))
         for a in d.iter('DisorderGeneAssociation'):
             if (a.findtext('Type/Name') or '').startswith(TYPES_GERMINAUX):
                 hgnc = next((x.findtext('Reference') for x in a.iter('GeneExternalReferenceSourceAssociation')
@@ -85,32 +86,32 @@ def lire_genes_orphanet():
                 if hgnc:
                     out['HGNC:' + hgnc].append(d.findtext('OrphaCode'))
         d.clear()
-    return out
+    return out, relies
 
 
 def lire_mondo():
-    par_mim, version, t = {}, None, None
-    def fin(t):
-        if t and t['id'].startswith('MONDO:') and not t['obs']:
-            for m in t['mim']:
-                par_mim.setdefault(m, (t['id'], t['nom']))
+    """Termes Mondo non obsolètes, avec leurs équivalents OMIM et Orphanet."""
+    termes, version, t = [], None, None
     with open(SRC / 'mondo.obo', encoding='utf-8') as f:
         for l in f:
             l = l.rstrip('\n')
             if l.startswith('data-version:'):
                 version = l.split('/')[-1]
             elif l.startswith('['):
-                fin(t)
-                t = {'id': '', 'nom': '', 'mim': [], 'obs': False} if l == '[Term]' else None
+                t = {'id': '', 'nom': '', 'mim': [], 'orpha': [], 'clingen': False, 'obs': False}
+                if l == '[Term]':
+                    termes.append(t)
             elif t is None:
                 continue
             elif l.startswith('id: '): t['id'] = l[4:]
             elif l.startswith('name: '): t['nom'] = l[6:]
             elif l.startswith('is_obsolete: true'): t['obs'] = True
+            elif l.startswith('subset: clingen'): t['clingen'] = True
             elif l.startswith('xref: OMIM:') and 'MONDO:equivalentTo' in l:
                 t['mim'].append(l[11:].split(' ')[0])
-    fin(t)
-    return par_mim, version
+            elif l.startswith('xref: Orphanet:') and 'MONDO:equivalentTo' in l:
+                t['orpha'].append(l[15:].split(' ')[0])
+    return [t for t in termes if t['id'].startswith('MONDO:') and not t['obs']], version
 
 
 def lire_genes_ncbi():
@@ -204,8 +205,12 @@ def choisir(refs, fr, en, codes_du_gene, mim_en, meme_nom):
 def construire():
     fr, date_orpha = lire_orphanet('fr')
     en, _ = lire_orphanet('en')
-    genes_orpha = lire_genes_orphanet()
-    mondo, version_mondo = lire_mondo()
+    genes_orpha, orpha_relies = lire_genes_orphanet()
+    termes, version_mondo = lire_mondo()
+    mondo = {}
+    for t in termes:
+        for m in t['mim']:
+            mondo.setdefault(m, (t['id'], t['nom']))
     ncbi = lire_genes_ncbi()
     genes, notes = lire_phenotypes()
     modeles = {r['en'].lower(): r['fr'] for r in tsv(TRAD / 'modeles.tsv')}
@@ -272,6 +277,28 @@ def construire():
             'autres': autres,
         }.items() if v}
 
+    # Maladies que Monarch peut rendre sans numéro MIM : reliées à un gène chez Orphanet, ou retenues par ClinGen.
+    sans_mim = {}
+    for x in termes:
+        if any(maladies.get(m, {}).get('nom') for m in x['mim']):
+            continue
+        codes = sorted((c for c in x['orpha'] if c in fr),
+                       key=lambda c: (-proximite(en.get(c, {}).get('nom', ''), x['nom'])[2], int(c)))
+        t = titres.get(x['id'])
+        if not (t or x['clingen'] or any(c in orpha_relies for c in codes)):
+            continue
+        if t and t['fr'] and (not codes or t['statut'] == 'validé'):
+            nom, source = t['fr'], 'validé' if t['statut'] == 'validé' else 'traduction'
+        elif codes:
+            nom, source = fr[codes[0]]['nom'], 'orphanet'
+        else:
+            nom, source = traduire(x['nom'], modeles), 'traduction'
+        if nom:
+            sans_mim[x['id']] = {k: v for k, v in {
+                'nom': nom, 'source': source, 'en': x['nom'],
+                'orpha': fiche(codes[0]) if codes else None, 'relation': 'E' if codes else None,
+            }.items() if v}
+
     index = collections.defaultdict(list)
     for mim, gids in genes.items():
         for g in gids:
@@ -287,7 +314,8 @@ def construire():
     return {
         'version': {'orphanet': date_orpha, 'mondo': version_mondo},
         'licence': 'CC BY 4.0. Orphanet (c) INSERM, Orphadata ; Mondo, Monarch Initiative ; NCBI Gene/MedGen. Voir README.',
-        'genes': index, 'maladies': maladies, 'orpha': dict(sorted(fiches.items(), key=lambda x: int(x[0]))),
+        'genes': index, 'maladies': maladies, 'mondo': dict(sorted(sans_mim.items())),
+        'orpha': dict(sorted(fiches.items(), key=lambda x: int(x[0]))),
     }, a_traduire
 
 
@@ -336,4 +364,6 @@ if __name__ == '__main__':
     relies = {p['mim'] for v in base['genes'].values() for p in v if 'mim' in p}
     print(f"{len(base['genes'])} gènes, {len(m)} phénotypes MIM dont {len(set(base['maladies']) - relies)} sans gène ; noms :",
           dict(collections.Counter(x.get('source', 'sans nom') for x in m)))
+    print(f"{len(base['mondo'])} maladies sans MIM, par identifiant Mondo ; noms :",
+          dict(collections.Counter(x['source'] for x in base['mondo'].values())))
     print(f"Sans nom français : {len(reste)} (traductions/a_traduire.tsv)")

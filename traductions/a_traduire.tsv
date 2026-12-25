@@ -47,7 +47,6 @@ mim	genes	en
 108950		Lown-Ganong-Levine syndrome
 108980		PR interval, variation in
 109050		aurocephalosyndactyly
-109100		autoimmune disease
 109120		Axenfeld-Rieger anomaly with partially absent eye muscles, distinctive face, hydrocephaly, and skeletal abnormalities
 109130		axial osteomalacia
 109160		azotemia, familial
@@ -716,7 +715,6 @@ mim	genes	en
 241000		hypogonadism with low-grade mental deficiency and microcephaly
 241100		hypogonadism, male
 241120		hypohidrosis with abnormal palmar dermal Ridges
-241150		hypokalemic alkalosis, familial, with specific renal tubulopathy
 241519		hypophosphatemia, renal, with intracerebral calcifications
 241540		hypopituitarism, congenital, with central diabetes insipidus
 242050		hypouricemia, hypercalcinuria, and decreased bone density
@@ -1410,7 +1408,6 @@ mim	genes	en
 612198		diastasis recti and weakness of the linea alba
 612267	TPCN2	
 612345		chromosome 2q31.2 deletion syndrome
-612348		thrombophilia, familial, due to decreased release of tissue plasminogen activator
 612362	PCSK1	
 612417		narcolepsy 4, susceptibility to
 612421		alopecia, androgenetic, 3
@@ -1539,8 +1536,6 @@ mim	genes	en
 618079	LIMA1	
 618352		central centrifugal cicatricial alopecia
 618406	MC4R	
-618443		neurodevelopmental disorder with or without variable brain abnormalities; NEDBA
-618500		holoprosencephaly 12 with or without pancreatic agenesis
 618807	LPA	
 618983	FUT3	
 619030	PRKAG3	
