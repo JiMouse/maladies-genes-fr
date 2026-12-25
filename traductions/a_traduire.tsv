@@ -1,4 +1,64 @@
 mim	genes	en
+100050		autosomal dominant Aarskog syndrome
+100200		abducens nerve palsy
+100600		familial acanthosis nigricans
+100700		Achard syndrome
+100820		Achoo syndrome
+101120		Sakati-Nyhan syndrome
+101840		hereditary papulotranslucent acrokeratoderma
+102000		acroleukopathy, symmetric
+102100		acromegaloid changes, cutis verticis gyrata, and corneal leukoma
+102150		acromegaloid facial appearance syndrome
+102300		restless legs syndrome, susceptibility to, 1
+102350		acromial dimples
+102400		acroosteolysis
+103230		adrenocortical hypofunction, chronic primary congenital
+103400		ainhum
+103420		alacrima, congenital, autosomal dominant
+104000		alopecia areata 1
+104110		familial focal alopecia
+104350		amastia, bilateral, with ureteral triplication and dysmorphism
+104400		amelia and terminal transverse hemimelia
+104600		amenorrhea-galactorrhea syndrome
+105300		amyotrophic dystonic paraplegia
+105563		anal sphincter dysplasia
+105565		anal sphincter myopathy, internal
+105580		anal canal carcinoma
+106050		angioma serpiginosum, autosomal dominant
+106230		aniridia, microcornea, and spontaneously Reabsorbed cataract
+106240		anisocoria
+106280		ankyloglossia
+106500		annular erythema
+106900		anonychia-ectrodactyly
+106990		anonychia-onychodystrophy with brachydactyly type b and ectrodactyly
+107320		familial antiphospholipid syndrome
+107550		aortic arch interruption, facial palsy, and retinal coloboma
+107650		obstructive sleep apnea syndrome
+107700		appendicitis, proneness to
+107800		arcus senilis
+107900		arms, malformation of
+108000		arteries, anomalies of
+108050		arteritis, familial granulomatous, with juvenile polyarthritis
+108100		arthritis, sacroiliac
+108450		asymmetric short stature syndrome
+108700		ataxia with fasciculations
+108725		atherosclerosis susceptibility
+108760		atresia of external auditory canal and conductive deafness
+108950		Lown-Ganong-Levine syndrome
+108980		PR interval, variation in
+109050		aurocephalosyndactyly
+109100		autoimmune disease
+109120		Axenfeld-Rieger anomaly with partially absent eye muscles, distinctive face, hydrocephaly, and skeletal abnormalities
+109130		axial osteomalacia
+109160		azotemia, familial
+109200		alopecia, androgenetic, 1
+109350		gastroesophageal reflux disease
+109543		leukemia, chronic lymphocytic, susceptibility to, 2
+109660		beta-amino acids, renal transport of
+109720		primary biliary cholangitis 1
+109740		bifid nose, autosomal dominant
+109820		bladder diverticulum
+110000		blepharochalasis, superior
 110450	AQP1	
 110500	SLC4A1	
 110700	ACKR1	
@@ -19,94 +79,1495 @@ mim	genes	en
 112010	SLC4A1	
 112050	SLC4A1	
 112100	ACHE	
+112270		bone pain, periodic
+112370		Brachmann-de Lange-like facial changes with microcephaly, metatarsus adductus, and developmental delay
+112440		Ballard syndrome
+112700		brachydactyly type A3
+113301		brachydactyly, type E, with atrial septal defect, type 2
+113470		brachymesomelia-renal syndrome
+113475		Brachymetatarsus 4
+113610		branchial myoclonus with spastic paraparesis and cerebellar ataxia
+113950		bundle branch block, familial isolated complete right
+113960		butyrylesterase 1
+114065		calcific aortic disease with immunologic abnormalities, familial
+114450		cancer, familial, with in vitro Radioresistance
+114600		canine teeth, absence of upper permanent
+114650		Car factor deficiency
+114700		Carabelli anomaly of maxillary molar teeth
+114900		intestinal neuroendocrine tumor G1
+115080		cardiac conduction defect
+115400		carpal displacement
+116870		celiac trunk compression syndrome
+117600		cerebral sarcoma
 117800	ABCC11	
+117850		cervical hypertrichosis with underlying kyphoscoliosis
+117900		cervical rib disease
+118000		cervical vertebral Bridge
+118005		cervical vertebral dysplasia
+118230		Charcot-Marie-Tooth disease, Guadalajara neuronal type
+118301		Charcot-Marie-Tooth disease with ptosis and parkinsonism
+118350		chemodectoma, intraabdominal, with cutaneous angiolipomas
+118610		chondrocalcinosis due to apatite crystal deposition
+118650		autosomal dominant chondrodysplasia punctata
+118670		Chondronectin
+118750		choreoathetosis, familial inverted
+118830		chylomicronemia, familial, due to circulating inhibitor of lipoprotein lipase
+118865		choroidal osteoma, bilateral
+118900		cirrhosis, familial, with antigenemia
+119100		split-hand/foot malformation with long bone deficiency 1
+119915		cluster headache, familial
 120080	ABCB1	
+120300		coloboma of macula
+120440		colonic varices without portal hypertension
+120450		comedones, familial Dyskeratotic
+120500		commissural lip pits
+121350		coracoclavicular joint, anomalous
+121390		cornea guttata with anterior polar cataracts
+121400		cornea plana 1, autosomal dominant
+121450		corneal degeneration, ribbonlike, with deafness
+122750		coxa vara
+122850		cranioacrofacial syndrome
+123540		cryofibrinogenemia, familial primary
+123557		cryptotia, familial
+124100		Balkan nephropathy
+124300		Darwinian tubercle of pinna
+124700		deafness, mid-tone neural
+124950		deafness, sensorineural, with peripheral neuropathy and arterial disease
+125000		deafness, unilateral
+125050		deafness with anhidrotic ectodermal dysplasia
+125280		dens evaginatus
+125300		dens in dente and palatal invaginations
+125320		dementia/parkinsonism with non-Alzheimer amyloid plaques
+125460		deoxyribose-5-phosphate aldolase deficiency
+125540		dermal Ridges, patternless
+125600		dermatosis papulosa nigra
+125635		familial dermatographia
+125890		diarrhea, glucose-stimulated secretory, with common variable immunodeficiency
+125900		diastema, dental medial
+126050		digitotalar dysmorphism; ulnar drift, hereditary
+126070		dilution, pigmentary
+126180		discrimination, Two-point, reduction 1N
+126250		distal osteosclerosis
+126320		distichiasis with congenital anomalies of the heart and peripheral vasculature
+126390		DNA, low-repetitive sequences of
+126500		double nail for fifth toe
+126840		duodenal ulcer due to antral G-cell hyperfunction
+126850		duodenal ulcer, hyperpepsinogenemic 1
+126900		familial Dupuytren contracture
+126950		dwarfism with tall vertebrae
+127100		dwarfism, Levi type
+127200		dwarfism with stiff joints and ocular abnormalities
+127350		dyschondrosteosis-nephritis syndrome
+128000		dystelephalangy
+128290		ear antitragus, tag at base of
+128300		ear exostoses
+128500		ear folding
+128600		ear malformation
+128700		preauricular fistulae, congenital
+128710		ear pits, posterior helical
+128800		ear without helix
+129540		ectodermal dysplasia syndrome with distinctive facial appearance and preaxial polydactyly of feet
+129550		ectodermal dysplasia with adrenal cyst
+129750		ectopia pupillae
+129810		ectrodactyly and ectodermal dysplasia without cleft lip/palate
+129830		ectrodactyly-cleft palate syndrome
+129840		edema, familial idiopathic, prepubertal
+129900		ectrodactyly, ectodermal dysplasia, and cleft lip-palate syndrome 1
+130090		Ehlers-Danlos syndrome, autosomal dominant, type unspecified
+130200		electroencephalographic peculiarity: 14 and 6 per sec. positive spike phenomenon
+130300		electroencephalographic peculiarity: fronto-precentral beta wave groups
+130700		emphysema, hereditary pulmonary
+131200		endometriosis, susceptibility to, 1
+131400		eosinophilia, familial
+131430		Eosinophilopenia
+131440		myeloproliferative disorder, chronic, with eosinophilia
+131600		epidermoid cysts
+131880		epidermolysis bullosa with deficiency of galactosylhydroxylysyl glucosyltransferase
+132090		self-limited childhood occipital epilepsy
+132990		erythema nodosum, familial
+133240		esophageal ring, lower
+133500		exchondrosis of pinna, posterior
+134300		facial spasm
+134400		factor 5 excess with spontaneous thrombosis
+134430		factor VII and Factor VIII, combined deficiency of
+134510		factor VIII and Factor IX, combined deficiency of
+134520		factors VIII, IX and XI, combined deficiency of
+134540		factor 9 and Factor XI, combined deficiency of
+134900		fibrinolytic defect
+135800		fibula, recurrent dislocation of head of
+136200		flushing of ears and somnolence
+136400		focal epithelial hyperplasia of the oral mucosa
+136540		fragile site 10Q23
+136600		Friedreich ataxia, so-called, with optic atrophy and sensorineural deafness
+136830		fucosidase regulator
+137050		gamma-A-globulin, defect in assembly of
+137100		IgAD1
+137210		gastric volvulus, intrathoracic
+137360		genochondromatosis
+137370		genu valgum, st. Helena familial
+137400		fissured tongue
+137500		giant neutrophil leukocytes
+137700		glaucoma with elevated episcleral venous pressure
+137900		globulin anomaly involving beta (2A)-globulin
+138070		Glucoglycinuria
+138277		glutamic acid decarboxylase, brain, membrane form
+138340		glutathione transferase activity toward trans-stilbene oxide
 138900	ABCG2	
+138920		granddad syndrome
+139000		granulosis rubra nasi
+139100		graying of hair, precocious
+139630		hairy nose tip
+139650		hairy palms and soles
+139800		hand clasping pattern
+140300		Hashimoto thyroiditis
+140400		progressive familial heart block type II
+140850		cavernous hemangiomas of face-supraumbilical midline raphe syndrome
+140900		hemangiomas of small intestine
+141405		clonic hemifacial spasm
+141700		hemolytic poikilocytic anemia due to reduced ankyrin binding sites
 141749	HBB HBG1 HBG2	
+142309		hemoglobin--variants for which the chain carrying the mutation 1S unknown or uncertain
+142350		hernia, double inguinal
+142400		hiatus hernia
+142500		heterochromia iridis
+142625		hirsutism, skeletal dysplasia, and impaired intellectual development
+142730		histiocytic dermatoarthritis
+143050		humeroradial synostosis
+143850		orthostatic hypotensive disorder, Streeten type
+144050		hyperheparinemia
+144110		hyperhidrosis palmaris ET plantaris
+144120		hyperimmunoglobulin G1(A1) syndrome
+144300		hyperlipoproteinemia, type II, and deafness
+145100		hyperpigmentation of eyelid
+145200		hyperpigmentation of Fuldauer and Kuijpers
+145270		hyperproglucagonemia
+145290		hyperreflexia
+145295		hypersecretion of adrenal androgens, familial
+145300		hypersensitivity pneumonitis, familial
+145590		hyperthermia, cutaneous, with headaches and nausea
+145800		hypertrophia musculorum vera
+146350		hypophosphatemic bone disease
+146450		hypospadias 3, autosomal
+146580		hypoxanthine guanine phosphoribosyltransferase suppressor
+146720		ichthyosis-cheek-eyebrow syndrome
+146830		immune deficiency, familial variable
+147050		IgE responsiveness, atopic
+147330		incisors, lower central, absence of
+147350		incisors, rotation of upper central
+147400		incisors, shovel-shaped
+147530		insensitivity to pain with hyperplastic Myelinopathy
+147540		insect Stings, hypersensitivity to
+147560		interferon antiviral depressor
+147610		iris pigment layer, cleavage of
+147710		intussusception
+147820		internal carotid artery, spontaneous dissection of
+148100		keloid formation
+148390		keratosis, familial actinic
+148800		isolated cloverleaf skull syndrome
+149000		angioosteohypertrophic syndrome
+149100		knuckle pads
+149500		Kyrle disease
+149600		labia minora, incomplete adhesion of
+150170		lactic acidosis, chronic adult form
+150270		laryngeal adductor paralysis
+150500		lattice degeneration of retina leading to retinal detachment
+150590		leg ulcers, familial, of juvenile onset
+150699		uterine corpus leiomyoma
+150700		leiomyoma of vulva and esophagus
+150900		lentigo
+151000		lentiginosis, centrofacial neurodysraphic
+151380		acute monocytic leukemia
+151500		leukocyte nuclear appendages, hereditary prevalence of
+151590		lichen sclerosus et atrophicus
+151610		levator-medial rectus synkinesis
+151620		lichen planus, familial
+151640		lip, hamartomatous
+151700		lipoma of the conjunctiva
+152300		lipoprotein types--Lt system
+152400		lipoprotein, variant of beta
+152420		lithium transport
+152450		low density lipoprotein, variation in molecular weight of
+152550		lumbar stenosis, familial
+153470		macrocephaly, benign familial
+153890		macular dystrophy, fenestrated sheen type
+154300		malocclusion due to protuberant upper front teeth
+154370		Mammastatin
+154570		mannose 6-phosphate receptor recognition defect, Lebanese type
+154750		marfanoid hypermobility syndrome
+154850		masticatory muscles, hypertrophy of
+155000		maxillofacial dysostosis
+155140		Meckel diverticulum
+155200		mediosternal depigmentation line
+155350		megalencephaly, autosomal dominant
+155700		melanoma, malignant familial intraocular
+155720		uveal melanoma
+155770		melanoma tumor antigen Gp90
+156000		Meniere disease
+156190		mental and growth retardation with amblyopia
+156220		meralgia paraesthetica, familial
+156230		mesomelic dwarfism of hypoplastic tibia and radius type
+156300		metachromasia of fibroblasts
+156520		metatarsus varus, type 1
+156830		micromelic bone dysplasia with cloverleaf skull
+156850		microphthalmia, isolated, with cataract 1
+156900		microphthalmia, isolated, with corectopia
+157150		microspherophakia with hernia
+157400		milia, multiple eruptive
+157950		tooth ankylosis
+158030		antigen defined by monoclonal antibody Aj9
+158040		antigen defined by monoclonal antibody T87
+158100		Monophalangy of great toe
+158250		nondisjunction
+158280		motion sickness
+158345		multiple exostoses with spastic tetraparesis
+158400		muscle cramps, familial
+158650		muscular atrophy, malignant neurogenic
+158800		muscular dystrophy, Barnes type
+159050		muscular dystrophy, pseudohypertrophic, with Internalized capillaries
+159100		muscular hypoplasia, congenital universal, of Krabbe
+159400		myasthenia, limb-girdle, autoimmune
+159500		myelinated optic nerve fibers
+159600		myoclonic epilepsy, Hartung type
+160300		myopathy, distal, infantile-onset
+160570		myopathy with storage of glycoproteins and Glycosaminoglycans
+160750		familial idiopathic inflammatory myopathy
+161470		nasal alar collapse, bilateral
+161480		nasal bones, absence of
+161500		nasal groove, familial transverse
+161530		nasal hyperpigmentation, familial transverse
+161700		necrotizing encephalomyelopathy, subacute, of Leigh, adult
+162240		neurofibromatosis-pheochromocytoma-duodenal carcinoid syndrome
+162260		neurofibromatosis, type III, mixed central and peripheral
+162270		neurofibromatosis, type IV, of Riccardi
+162370		neuropathy, congenital, with arthrogryposis multiplex
+162600		neuropathy, with paraprotein in serum, cerebrospinal fluid and urine
+162700		neutropenia, chronic familial
+163050		nevus anemicus
+163100		nevus flammeus of nape of neck
+163600		nipples inverted
+163850		noduli Cutanei, multiple, with urinary tract abnormalities
+164000		nose, anomalous shape of
+164100		nystagmus 2, congenital, autosomal dominant
+164150		nystagmus, hereditary vertical
+164680		onychogryposis, pedal, with keratosis plantaris and coarse hair
+164750		omphalocele, autosomal
+165000		ophthalmoplegia, familial static
+165098		ophthalmoplegia, familial total, with iris transillumination
+165199		optic atrophy, hearing loss, and peripheral neuropathy, autosomal dominant
+165200		optic atrophy with demyelinating disease of CNS
+165590		orofaciodigital syndrome X
+165670		ossified ear cartilages
+165680		ossicular malformations, familial
+166230		osteogenesis imperfecta with opalescent teeth, blue sclerae and wormian bones but without fractures
+166400		osteomas of mandible
+166705		dacryocystitis-osteopoikilosis syndrome
+166740		osteosclerosis with ichthyosis and fractures
+166910		ovalocytosis, hereditary hemolytic, with defective erythropoiesis
+166950		dermoid cyst of ovary
+166990		osteochondrodysplasia, rhizomelic, with callosal agenesis, thrombocytopenia, hydrocephalus, and hypertension
+167600		palmaris longus muscle, absence of
+167755		pancreas, dorsal, agenesis of
+167850		pancytopenia and occlusive vascular disease
+167870		panic disorder 1
+167900		papillomatosis, confluent and reticulated
+167950		papillomatosis, florid, of nipple
+168100		paralysis agitans, juvenile, of Hunt
+168200		Paramolar tubercle of bolk
+168800		Parotidomegaly, hereditary bilateral
+168830		Passovoy factor defect
+168900		chondromalacia patellae
+169000		patella, familial recurrent dislocation of
+169200		Pechet factor deficiency
+169300		pectus excavatum
+169545		pelvic lipomatosis with crossed renal ectopia
+170600		normokalemic periodic paralysis
+170700		peripheral dysostosis
+170900		pernicious anemia
+170980		peroneal nerve, accessory deep
+170990		peroxidase, salivary
+171000		Peyronie disease
+171100		phagocytosis, plasma-related defect 1N
 171200	TAS2R38	
+171420		pheochromocytoma-islet cell tumor syndrome
+171450		phlebectasia of lips
+171480		phocomelia-ectrodactyly-deafness-sinus arrhythmia syndrome
+171660		phosphatase, acid, of tissues
+172110		phosphoglucomutase 4
+172150		6-phosphogluconolactonase deficiency
+172290		phosphoglycoprotein 1
+172500		photomyoclonus, diabetes mellitus, deafness, nephropathy, and cerebral dysfunction
+172900		pigmented purpuric eruption
+173000		pilonidal sinus
+173395		platelet adenylate cyclase activity
+173400		platelet aggregation, spontaneous
+173420		platelet disorder, undefined
+173450		platelet factor 3 deficiency
+173560		platelet membrane fluidity
+173580		platelet responsiveness to adrenaline, depressed
+173590		platelet signal processing defect
+175400		polyposis, intestinal, scattered and discrete
+175450		polyposis, intestinal, with multiple exostoses
+175750		popliteal cyst
+176250		posterior column ataxia
+176600		presenile dementia, Kraepelin type
+176620		priapism, familial idiopathic
+176630		primary release disorder of platelets
+176780		pelvic organ prolapse, susceptibility to
+176800		pronation-supination of the forearm, impairment of
+176900		proteolytic capacity of plasma
+177050		Protrusio acetabuli
+177100		pruritus, hereditary localized
+177300		pseudoarthrogryposis
+177350		Pseudoatrophoderma colli
+177700		glaucoma 1, open angle, P
+177750		pseudomonilethrix
+177990		pterygium colli, isolated
+178350		pubic bone dysplasia
+178400		pulmonary edema of mountaineers, susceptibility to
+178650		pulmonic stenosis, atrial septal defect, and unique electrocardiographic abnormalities
+178651		pulmonic stenosis and deafness
+178900		pupillary membrane, persistence of
+179000		purpura simplex
+179010		pyloric stenosis, infantile hypertrophic, 1
+179200		radial heads, posterior dislocation of
+179400		radius, aplasia of, with cleft lip/palate
+179450		ragweed sensitivity
+179500		raindrop hypopigmentation
+179600		Raynaud disease
 179620	CD151	
+179650		red cell permeability defect
+179700		red cell phospholipid defect with hemolysis
+179900		retinal aplasia
+180020		retinal cone dystrophy type 1
+180050		retinal detachment
+180080		retinal venous beading
+180210		dominant pericentral pigmentary retinopathy
+180270		retinoschisis, autosomal dominant
+180350		rheumatoid nodulosis
+180360		rhiny
+180950		salivary substance, Clostridium botulinum type
+181010		salivary duct calculi
+181440		Scheuermann disease
+181460		Schistosoma mansoni infection, susceptibility/resistance to
+181700		sclerocornea, autosomal dominant
+181750		scleroderma, familial progressive
+182190		sinus node disease and myopia
+182200		sella turcica, bridged
+182220		sister chromatid exchange, frequency of
+182255		skeletal dysplasia with delayed epiphyseal and carpal bone ossification
+182400		Somatomedin, embryonic
+182610		spastic paraplegia, epilepsy, and impaired intellectual development
+182800		spastic paraplegia with associated extrapyramidal signs
+182830		spastic paraplegia, optic atrophy, and dementia
+182882		sperm protamine P4
+182950		spinal arachnoiditis
+182970		spinal muscular atrophy, facioscapulohumeral type
+182990		spinal intradural arachnoid cysts
+183020		spinal muscular atrophy, segmental
+183050		spinocerebellar ataxia with rigidity and peripheral neuropathy
+183100		spinocerebellar atrophy with pupillary paralysis
+183350		splenomegaly syndrome with splenic Germinal center hypoplasia and reduced circulating T helper cells
+183400		split lower lip
+183500		split-hand and split-foot with hypodontia
+183850		spondyloepiphyseal dysplasia with punctate corneal dystrophy
+184100		spondyloepiphyseal dysplasia tarda, autosomal dominant
+184200		spondylolisthesis
+184300		spondylosis, cervical
+184700		polycystic ovary syndrome
+184800		sternum, premature obliteration of sutures of
+185069		storm syndrome
+185100		strabismus, susceptibility to
+185200		striae distensae, familial
+185460		sulfhemoglobinemia, congenital
+185540		surface antigen, glycoprotein 75
+185600		symphalangism of toes
+185610		surface polypeptides, anonymous
+185650		symphalangism, C. S. Lewis type
+186400		calcaneonavicular coalition
+186575		synovial chondromatosis, familial, with dwarfism
+186600		syringomas, multiple
+186750		talonavicular coalition
+186850		tarsal coalition
+186890		tear protein, anodal
+186950		T-cell Subgroups, non-HLA-linked
+187050		teeth present at birth
+187100		teeth, supernumerary
+187340		temperature-sensitive lethal mutation
+187350		telecanthus
+187400		spermatic cord torsion
+187501		tetralogy of fallot and glaucoma
+187550		thalassemia, beta+, silent allele
+188020		thrombocytopenia, cyclic
+188100		thumb deformity
+188560		thyroid hormone plasma membrane transport defect
+188700		Blount disease, infantile
+188800		tibial torsion, bilateral medial
+189000		toe, fifth, number of phalanges 1N
+189100		toe, misshapen
+189150		toe, rotated fifth
+189200		toes, relative length of first and second
+189230		toes, space between first and second
+189490		malposition of teeth with or without hypodontia/oligodontia
+189600		inherited torticollis
+189700		torus palatinus and torus mandibularis
+190200		tremor of intention, ataxia, and lipofuscinosis
+190345		trichoepitheliomas, multiple desmoplastic
+190410		trigger thumb
+190420		triglyceride storage disease, type 1
+190430		triglyceride storage disease, type 2
+190500		triphalangeal thumb with double phalanges
+190600		triphalangeal thumb, Nonopposable
+190650		Say-field-Coldwell syndrome
+190800		Tristichiasis
+191000		humerus trochlea aplasia
+191150		Tuftsin deficiency
+191181		suppressor of tumorigenicity 3
+191200		tune deafness
+191500		Undritz anomaly
+191550		ureter, bifid or double
+191600		ureter cancer
+191650		ureterocele
+191700		urolithiasis, uric acid, autosomal dominant
+191850		urticaria, aquagenic
+191950		urticaria, familial localized heat
+192000		uterine anomalies
+192200		varicose disease
+192300		vascular helix of umbilical cord
+192310		vasculitis, lymphocytic, nodular
+192400		veins, pattern of, on anterior thorax
+192700		venular insufficiency, systemic
+192900		vertebral hypoplasia with lumbar kyphosis
+193005		vestibulocochlear dysfunction, progressive
+193007		benign paroxysmal positional vertigo
+193250		volvulus of midgut
+193450		vulvovaginitis, allergic seminal
+194320		Woronets trait
+194400		xeroderma pigmentosum, autosomal dominant, mild
+200400		achalasia, familial esophageal
+201020		Goodman syndrome
+201310		acrorenal syndrome, autosomal recessive
+202155		adrenal hypoplasia, cytomegalic type
+202355		adrenocortical unresponsiveness to ACTH with postreceptor defect
+202550		aganglionosis, total intestinal
+202600		agenesis of cerebral white matter
+203600		Moynahan syndrome
+204730		amino aciduria with mental deficiency, dwarfism, muscular dystrophy, osteoporosis, and acidosis
+204800		Amobarbital, deficient N-hydroxylation of
+204850		amyloidosis of gingiva and conjunctiva with impaired intellectual development
+204900		amyloidosis, cutaneous bullous
+205000		amyotonia congenita
+205200		juvenile amyotrophic lateral sclerosis with dementia
+205250		amyotrophic lateral sclerosis with polyglucosan bodies
+206000		pyridoxine-responsive sideroblastic anemia
+206300		anemia, nonspherocytic hemolytic, associated with abnormality of red cell membrane
+206400		anemia, nonspherocytic hemolytic, possibly due to defect in porphyrin metabolism
+206570		angiomatosis, diffuse Corticomeningeal, of Divry and van Bogaert
+206600		anhidrosis, familial generalized, with abnormal or absent sweat glands
+207000		anosmia for isobutyric acid
+207300		antithrombin, familial hemorrhagic diathesis due to
+207500		imperforate anus
+207790		intracranial arachoid cyst
+207950		Chiari malformation type II
+208060		arteriosclerosis, severe juvenile
+208081		arthrogryposis, distal, with impaired intellectual development and characteristic facies
+208300		chylous ascites
+208600		asthma, short stature, and elevated IgA
+208700		ataxia with myoclonic epilepsy and presenile dementia
+208750		ataxia, deafness, and cardiomyopathy
+208870		ataxia-microcephaly-cataract syndrome
+208910		ataxia-telangiectasia with generalized skin pigmentation and early death
+209050		Athrombia, essential
+209100		atonic-astatic syndrome of Foerster
+209600		atrioventricular dissociation
+209850		autism
+210050		berry aneurysm, cirrhosis, pulmonary emphysema, and cerebral calcification
+210400		bifid nose, autosomal recessive
 210750	SLC24A4	
+211120		bone dysplasia, lethal Holmgren type
+211200		Bowen syndrome of multiple malformations
+211355		congenital bowing of long bones
+211369		brachydactyly, type A2, with microcephaly
+211390		Sabinas brittle hair syndrome
+211965		camptodactyly-ichthyosis syndrome
+211990		camptomelic syndrome, long-limb type
+212067		congenital disorder of glycosylation, type i/IIx
+212080		cardiac lipidosis, familial
+212090		cardiac septal defects with coarctation of the aorta
+212100		cardioauditory syndrome of Sanchez Cascos
+212130		cardiomyopathy associated with myopathy and sudden death
+212160		carnitine deficiency, myopathic
+212400		congenital cataract-ichthyosis syndrome
+212790		premature centromere division
+212800		cephalin lipidosis
+212850		cerebellar ataxia and neurosensory deafness
+212890		cerebellar ataxia, benign, with thermoanalgesia
+213400		myoclonic cerebellar dyssynergia
+213500		cerebral angiopathy, dysphoric
+213820		cerebral malformation, seizures, hypertrichosis, and overlapping fingers
+213900		cerebral sclerosis similar to Pelizaeus-Merzbacher disease
+213950		cerebrocortical degeneration of infancy
+214290		cervical vertebrae, agenesis of
+214980		cholestasis with gallstone, ataxia, and visual disturbance
+215030		cholesterol pneumonia
+215050		chondrodysplasia calcificans Metaphysealis
+215250		chondroitin-6-sulfaturia, defective cellular immunity, nephrotic syndrome
+215450		chorea, benign familial
+215510		chromosomal instability with tissue-specific radiosensitivity
+215518		ciliary discoordination due to random ciliary orientation
+215520		ciliary dyskinesia with transposition of ciliary microtubules
+215550		circumvallate placenta syndrome
+215720		citrulline transport defect
+215800		cleft larynx, posterior
+216330		cleidocranial dysplasia, recessive form
+216950		complement component C1r/C1s deficiency
+217200		convulsive disorder, familial, with prenatal or early onset
+217500		band keratopathy
+217520		corneal degeneration, band-shaped spheroid
+217990		corpus callosum, agenesis of
+218100		cranial nerves, congenital paresis of
+218200		cranial nerves, recurrent paresis of
+218530		craniosynostosis with anomalies of the cranial base and digits
+218550		craniosynostosis-fibular aplasia syndrome
+218649		craniosynostosis-intellectual disability syndrome of 51N and Gettig
+218650		craniosynostosis-impaired intellectual development-clefting syndrome
+219070		curved nail of fourth toe
+219400		cyanosis and hepatic disease
+219550		cysteine Peptiduria
+220300		deafness, congenital, and familial myoclonic epilepsy
+220900		deafness, congenital, with total albinism
+221500		deafness, neural, congenital moderate
+221700		deafness, neural, with atypical atopic dermatitis
+221745		hearing loss, sensorineural, autosomal-mitochondrial type
+221950		dextrocardia with unusual facies and microphthalmia
+222350		diaminopentanuria
+222690		hyperdibasic aminoaciduria type 1
+223300		disseminated sclerosis with narcolepsy
+223320		diverticulosis, small-intestinal
+223350		Dohle bodies and leukemia
+223500		dwarfism, low-birth-weight type, with unresponsiveness to growth hormone
+223540		dwarfism, intellectual disability, and eye abnormality
+223550		dwarfism, proportionate, with hip dislocation
+224000		dysautonomia-like disorder
+224250		dysmyelination with jaundice
+224550		dystonia with Ringbinden
+225000		Rosselli-Gulienetti syndrome
+225310		Ehlers-Danlos syndrome, fibronectinemic type
+225700		encephalomalacia, multilocular
+225740		encephalopathy, axonal, with necrotizing myopathy, cardiomyopathy, and cataracts
+226100		endocardial fibroelastosis and coarctation of abdominal aorta
+226110		endothelial dystrophy, congenital hereditary, with nail hypoplasia
+226150		enterocolitis
+226500		epidermolysis bullosa dystrophica Neurotrophica
+226735		epidermolysis bullosa with diaphragmatic hernia
+226800		epilepsy, photogenic, with spastic diplegia and impaired intellectual development
+226950		epiphyseal dysplasia of femoral head, myopia, and deafness
+226985		epithelial squamous dysplasia, keratinizing desquamative, of urinary tract
+227000		erythema of acral regions
+227150		ethanolaminosis
 227220	OCA2 HERC2	
 227240	SLC45A2	
+227250		facial abnormalities, kyphoscoliosis, and impaired intellectual development
+227310		factor V and factor VIII, combined deficiency of, with normal protein C and protein C inhibitor
+227320		faciothoracogenital syndrome
+227850		Fanconi-like syndrome
+228020		fascial dystrophy, congenital
+228100		visceral steatosis, congenital
+228400		fever, familial lifelong persistent
+228800		fibrosclerosis, multifocal
+229045		focal epithelial hyperplasia
+229230		Fraser-like syndrome
+229250		Freesia Flowers, inability to smell
+229310		Friedreich ataxia and congenital glaucoma
+229500		fructose and galactose intolerance
+231630		monosodium glutamate sensitivity
+231970		gluteal muscles, absence of
+232900		glycoprotein storage disease
+233270		GOMBO syndrome
+233800		grouped pigmentation of the retina
+234030		hair defect with photosensitivity and impaired intellectual development
+234350		Halothane hepatitis
+234800		hemangiomatosis, cutaneous, with associated features
+234820		hemangiopericytoma, malignant
+235370		hemolytic anemia with thermal sensitivity of red cells
+235500		hemosiderosis, pulmonary, with deficiency of gamma-a globulin
+235750		Hirschsprung disease with ulnar polydactyly, polysyndactyly of big toes, and ventricular septal defect
+235900		familial lipochrome histiocytosis
+236130		homocarnosinosis
+236300		Hooft disease
+236410		humeroradial synostosis with craniofacial anomalies
+236450		Hutterite cerebroosteonephrodysplasia syndrome
+236635		autosomal recessive hydrocephalus due to congenital stenosis of aqueduct of Sylvius
+237100		hymen, imperforate
+237550		hyperbilirubinemia, conjugated, type 3
+237800		hyperbilirubinemia, shunt, primary
+238340		hyperleucine-Isoleucinemia
+238350		hyperlexia
+238710		hyperlysinemia due to defect in lysine transport into mitochondria
+238750		hyperlysinuria with hyperammonemia
+238800		hypermetabolism due to defect in mitochondria
+238950		hyperopia, high
+239199		hyperparathyroidism, neonatal self-limited primary, with hypercalciuria
+239350		hyperphosphatemia, polyuria, and seizures
+239711		hypertelorism and tetralogy of fallot
+239900		hypertrophic neuropathy and cataract
+240000		hyperuricemia, infantile, with abnormal behavior and normal hypoxanthine guanine phosphoribosyltransferase
+240150		hypervitaminosis a, susceptibility to
+240400		scurvy
+241000		hypogonadism with low-grade mental deficiency and microcephaly
+241100		hypogonadism, male
+241120		hypohidrosis with abnormal palmar dermal Ridges
+241150		hypokalemic alkalosis, familial, with specific renal tubulopathy
+241519		hypophosphatemia, renal, with intracerebral calcifications
+241540		hypopituitarism, congenital, with central diabetes insipidus
+242050		hypouricemia, hypercalcinuria, and decreased bone density
+242400		ichthyosis congenita with biliary atresia
+242550		ichthyosis, split hairs, and amino aciduria
+242670		ciliary dyskinesia with defective radial spokes
+242680		ciliary dyskinesia with excessively long cilia
+242880		Immunoerythromyeloid hypoplasia
+242890		immunoglobulin d level in plasma, low
+243050		indolylacroyl glycinuria with impaired intellectual development
+243080		inosine phosphorylase deficiency, immune defect due to
+243100		internal carotid arteries, hypoplasia of
+243110		immunodeficiency with defective T-cell response to interleukin 1
+243320		intrinsic factor and r binder, combined congenital deficiency of
+243450		isovaleric acid, inability to smell
+244100		Jumping Frenchmen of Maine
+244510		keratoconus and congenital hip dysplasia
+244600		keratoconus posticus circumscriptus
+245160		Kniest-like dysplasia with pursed lips and ectopia lentis
+245180		Kifafa seizure disorder
+245552		Lambotte syndrome
+246400		letterer-Siwe disease
+246470		leukemia, acute myelocytic, with polyposis coli and colon cancer
 247420	BCAM	
+247430		chronic mucocutaneous candidiasis due to inhibition of lymphoblastic transformation
+247450		chronic mucocutaneous candidiasis due to intrinsic defect in lymphoblastic transformation
+247630		lymphoid system deterioration, progressive
+247640		lymphoblastic leukemia, acute, with lymphomatous features
+247650		chronic mucocutaneous candidiasis due to lymphokine deficiency
+247800		lymphopenic hypergammaglobulinemia, antibody deficiency, autoimmune hemolytic anemia, and glomerulonephritis
+247950		lysine malabsorption syndrome
+248010		macroepiphyseal dysplasia with osteoporosis, wrinkled skin, and aged appearance
+248100		macrosomia adiposa congenita
+248260		magnesium, elevated red cell
+248350		malocclusion and short stature
+248400		mandibulofacial dysostosis with mental deficiency
+249230		megaepiphyseal dwarfism
+249240		megalencephaly with dysmyelination
+249300		megalocornea
+249670		mesoaxial hexadactyly and cardiac malformation
+250215		metaphyseal acroscyphodysplasia
+250300		metaphyseal chondrodysplasia, Pena type
+250450		metaphyseal dysplasia, anetoderma, and optic atrophy
+250500		metaphyseal modeling abnormality, skin lesions, and spastic paraplegia
+250700		methemoglobin reductase deficiency
+250900		methionine malabsorption syndrome
+251700		microphthalmia with hyperopia, retinal degeneration, macrophakia, and dental anomalies
+251800		microtia with meatal atresia and conductive deafness
+251945		mitochondrial myopathy with a defect in mitochondrial-protein transport
+252250		chronic mucocutaneous candidiasis due to monocyte chemotactic disorder
+252300		Morquio syndrome C
+253240		mucus inspissation of respiratory tract
+253590		muscular dystrophy, adult-onset, with leukoencephalopathy
+254120		muscular hypertonia, lethal
+254150		musk, inability to smell
+254190		myasthenia, congenital, refractory to acetylcholinesterase inhibitors
+254700		myeloproliferative disease, autosomal recessive
+254950		myopathy, granulovacuolar lobular, with electrical myotonia
+254960		myopathy due to malate-aspartate shuttle defect
+255140		myopathy with giant abnormal mitochondria
+255900		myxedema
+256720		neurologic disease, infantile multisystem, with osseous fragility
+256855		neuropathy, hereditary motor and sensory, with excessive myelin folding complex, autosomal recessive
+256860		neuropathy, hereditary sensory, atypical
+256870		neuropathy, painful
+257100		neutropenia, lethal congenital, with eosinophilia
+257150		neutrophil actin dysfunction
+257350		cystic hygroma
+257500		obesity-hypoventilation syndrome
+257600		ocular myopathy with curare sensitivity
+258300		olivopontocerebellar atrophy II, autosomal recessive
+258360		Onychotrichodysplasia and neutropenia
+258400		ophthalmoplegia totalis with ptosis and miosis
+258470		ophthalmoplegic neuromuscular disorder with abnormal mitochondria
+258650		optic atrophy, hearing loss, and peripheral neuropathy, autosomal recessive
+258700		Opticocochleodentate degeneration
+258800		oral sensibility, disturbance of
+258850		orofaciodigital syndrome III
+259200		Blount disease, adolescent
+259270		osteodysplasty, precocious, of Danks, Mayne, and Kozlowski
+259550		osteoid osteoma
+259650		osteoma of middle ear
+260150		palant cleft palate syndrome
+260480		pancreatitis, sclerosing cholangitis, and sicca complex
+260555		Partington-Anderson syndrome
+260650		pellagra-like syndrome
+260900		pericardial effusion, chronic
+260950		periodontitis, chronic, adult
+260970		peripheral neuropathy, ataxia, focal necrotizing encephalopathy, and spongy degeneration of brain
+261400		peroneus tertius muscle, absence of
+261590		phenformin 4-hydroxylation
+262710		pituitary dwarfism with large sella turcica
+262800		plasma clot retraction factor, deficiency of
+262875		platelet prostacyclin receptor defect
+262900		pleoconial myopathy with salt craving
+263000		desquamative interstitial pneumonia
+263100		polycystic kidney, cataract, and congenital blindness
+263450		polydactyly, postaxial, type A5
+263550		polymyoclonus, infantile
+263600		polysaccharide, storage of unusual
+263610		polyhydramnios, chronic idiopathic
+264050		prenatal bowing
+264060		Prepapillary vascular loops
+264110		prolactin deficiency, isolated
+264120		prolactin deficiency with obesity and enlarged testes
+264140		prune belly syndrome with pulmonic stenosis, impaired intellectual development, and deafness
+264420		fundus dystrophy, pseudoinflammatory, recessive form
+264500		Pseudouridinuria and mental defect
+265200		pulmonary bullae causing pneumothorax
+265500		pulmonic stenosis
+265600		pulmonic stenosis and congenital nephrosis
+265950		pyloric atresia
+266250		radiculoneuropathy, fatal neonatal
+266350		red skin pigment anomaly of new guinea
+266400		Reese retinal dysplasia
+266810		renal and mullerian duct hypoplasia
+267200		renal tubular acidosis 3
+267400		renal-genital-middle ear anomalies
+267450		respiratory distress syndrome in premature infants
+267480		respiratory underresponsiveness to hypoxia and hypercapnia
+267740		retinal degeneration and epilepsy
+267900		retinal telangiectasia and hypogammaglobulinemia
+268010		retinitis pigmentosa inversa with deafness
+268025		late-adult onset retinitis pigmentosa
+268040		retinohepatoendocrinologic syndrome
+268050		retinopathy, pigmentary, and intellectual disability
+268060		autosomal recessive pericentral pigmentary retinopathy
+268080		retinoschisis of fovea
+268500		Rowley-Rosenberg syndrome
+269630		second metatarsal-metacarpal syndrome
+269650		secretory component deficiency
+269720		seizures, benign familial neonatal, autosomal recessive
+269800		senile plaque formation
+269870		short stature-obesity syndrome
+270220		Sjogren-Larsson-like ichthyosis without CNS or eye involvement
+270425		sodium-potassium-ATPase activity of red cell
+270500		ataxia, spastic, childhood-onset, autosomal recessive, with optic atrophy and impaired intellectual development
+270600		spastic diplegia and impaired intellectual development
+270805		spastic paraplegia with myoclonic epilepsy
+271109		spinal muscular atrophy with impaired intellectual development
+271110		spinal muscular atrophy with microcephaly and mental subnormality
+271200		spinal muscular atrophy, Ryukyuan type
+271220		scapuloperoneal spinal muscular atrophy, autosomal recessive
+271322		spinocerebellar degeneration with slow eye movements
+271500		splenoportal vascular anomalies
+271520		spondylocostal dysostosis-anal and genitourinary malformations syndrome
+271530		brachyolmia type 1, Hobaek type
+271600		spondyloepiphyseal dysplasia tarda, autosomal recessive
+271630		brachyolmia type 1, toledo type
+271950		subaortic stenosis, membranous
+272000		sucrosuria, hiatus hernia, and impaired intellectual development
+272350		Summitt syndrome
+272450		syndesmodysplasic dwarfism
+272620		tardive dyskinesia
+272650		Tatsumi factor deficiency
+272700		taurodontism
+272980		taurodontia-absent teeth-sparse hair syndrome
+273000		teeth, fused
+273120		teratoma, pineal
+273150		testes, rudimentary
+273390		tetraamelia with ectodermal dysplasia and lacrimal duct abnormalities
+273490		thalamic degeneration, symmetric infantile
+273680		thanatophoric dysplasia, Glasgow variant
+273770		inherited threoninemia
+274200		thumb, distal hyperextensibility of
+274210		thymic aplasia with fetal death
+274230		thymoma, familial
+275000		Graves disease, susceptibility to, 1
+275190		tiglic acidemia
+275230		tibia, absence of, with congenital deafness
+275250		tongue, pigmented fungiform papillae of
+275370		tricarboxylic acid cycle, defect of
+276100		Tryptophanuria with dwarfism
+276200		T-substance anomaly
+276800		Tyrosinosis
+276822		ulnar agenesis and endocardial fibroelastosis
+277100		Valinemia
+277150		van Bogaert-Hozay syndrome
+277350		hypercarotenemia and vitamin A deficiency, autosomal recessive
+277465		vitiligo, progressive, with impaired intellectual development and urethral duplication
+277720		whistling face syndrome, recessive form
+277730		Wernicke-Korsakoff syndrome
+278200		wooly hair-hypotrichosis-everted lower lip-outstanding ears syndrome
+278900		xylosidase deficiency
+300001		ichthyosis, X-linked, without steroid sulfatase deficiency
+300042		alopecia, congenital
+300073		fetal akinesia syndrome, X-linked
+300082		CGF1
+300125		migraine, familial typical, susceptibility to, 2
+300136		diabetes mellitus, insulin-dependent, X-linked, susceptibility to
+300158		arthrogryposis, congenital, lower limb, X-linked
+300184		hypotonia, congenital nystagmus, ataxia, and abnormal auditory brainstem responses
+300211		episodic muscle weakness, X-linked
+300221		lymphoma, Hodgkin, X-linked pseudoautosomal
+300228		testicular germ cell tumor 1
+300233		radioulnar synostosis, radial ray abnormalities, and severe malformations in the male
+300245		ptosis, hereditary congenital 2
+300259		Mycobacterium tuberculosis, susceptibility to, X-linked
+300273		goiter, multinodular 2
+300337		Ito hypomelanosis
+300351		Graves disease, susceptibility to, X-linked 1
+300378		radial ray deficiency, X-linked
+300388		polymicrogyria, bilateral perisylvian, X-linked
+300580		myopathy, congenital, with fiber-type disproportion, X-linked
+300613		myopia 13, X-linked
+300619		cataract, ataxia, short stature, and impaired intellectual development
+300652		angioma serpiginosum, X-linked
+300705		chromosome Xp11.22 duplication syndrome
+300710		alopecia, androgenetic, 2
+300711		pyloric stenosis, infantile hypertrophic, 4
+300719		deafness, cataract, retinitis pigmentosa, and sperm abnormalities
+300829		cardiomyopathy, fatal fetal, due to myocardial calcification
+300861		intellectual developmental disorder, X-linked, syndromic, Chudley-Schwartz type
 300910	PLS3	
 300932	SERPINA7	
 301052	F9	
+301069		chromosome Xq13 duplication syndrome
+301149		retinal dystrophy, X-linked, Gardner-Hardcastle type
 301172	SAT1	
 301174	SMARCA1	
+301201		X-linked amelogenesis imperfecta hypoplastic/hypomaturation 2
+301410		neural tube defects, X-linked
+301700		anosmia, isolated congenital, X-linked
+301800		imperforate anus
+301850		tubulin, beta
+302400		central incisors, absence of
+302600		spinocerebellar ataxia, X-linked 2
+302700		cerebral sclerosis, diffuse, scholz type
+302803		Charcot-Marie-Tooth peroneal muscular atrophy, X-linked, with aplasia cutis congenita
+304030		cone dystrophy, X-linked, with tapetal-like sheen
+304200		cutis verticis gyrata, thyroid aplasia, and impaired intellectual development
+304950		Dyggve-Melchior-Clausen syndrome, X-linked
+305350		epidermodysplasia verruciformis, X-linked
+305700		X-linked spermatogenic failure 1
+305800		membranoproliferative glomerulonephritis, X-linked
+305920		glutamyl ribose-5-phosphate storage disease
+306300		granulomas, congenital cerebral
+306800		hemophilia A with vascular abnormality
+306930		hemopoietic proliferation
+306960		Hhhh syndrome
+307830		hypouricemia, familial renal, due to tubular hypersecretion
+308200		ichthyosis and male hypogonadism
+308220		immunodeficiency, X-linked, with deficiency of 115,000 Dalton surface glycoprotein
+308250		immunoglobulin M, level of
+308280		impacted teeth, multiple
+308290		imprinting gene related to retinoblastoma
+308500		iris hypoplasia with glaucoma
+308600		jaundice, familial obstructive, of infancy
+308750		Kallmann syndrome with spastic paraplegia
+308950		Lesch-Nyhan phenotype with normal HGPRT
+308960		leukemia, acute, X-linked
+309100		macular dystrophy, X-linked
+309640		impaired intellectual development with spastic paraplegia
+309840		modifier, X-linked, for Neurofunctional defects
+309930		muscular dystrophy, cardiac type
+309950		muscular dystrophy, Hemizygous lethal type
+310000		muscular dystrophy, Mabry type
+310095		muscular dystrophy, progressive Pectorodorsal
+310350		myelolymphatic insufficiency
+310460		myopia 1, X-linked
+310470		hereditary sensory neuropathy X-linked
+310650		nuclear ribonucleic acid
+310800		nystagmus, myoclonic
+310900		occipital hair, white lock of
+310980		omphalocele, X-linked
+311000		ophthalmoplegia, external, and myopia
+311100		optic atrophy--spastic paraplegia syndrome
+312210		radiation sensitivity of natural killer activity
+312500		reticuloendotheliosis, X-linked
+312550		X-linked retinal dysplasia
+312780		Russell-silver syndrome, X-linked
+313000		spatial visualization, aptitude for
+314000		thrombocytopenia with elevated serum IgA and renal disease
+314100		thumbs, congenital Clasped
+314380		unique green phenomenon
+314500		van den Bosch syndrome
+314550		vesicoureteral reflux, X-linked
+314560		Von Willebrand disease, X-linked form
+314570		widow's peak syndrome
+400004		retinitis pigmentosa Y-linked
+400021		lymphoma, Hodgkin, Y-linked pseudoautosomal
+400043		hearing loss, Y-linked 1
+425500		hairy ears, Y-linked
+489000		ubiquitin-activating enzyme, Y-linked
+500001		Leber optic atrophy and dystonia
+500003		striatonigral degeneration, infantile, mitochondrial
+500005		hypomagnesemia, hypertension, and hypercholesterolemia, mitochondrial
+500006		cardiomyopathy, infantile hypertrophic
+500007		cyclic vomiting syndrome
+500013		Charcot-Marie-Tooth disease, axonal, mitochondrial form, 1
+500014		mitochondrial complex I deficiency, mitochondrial type 1
+500015		mitochondrial complex 5 (ATP synthase) deficiency, mitochondrial type 1
+500018		spastic paraplegia, mitochondrial
+502500		Alzheimer disease, susceptibility to, mitochondrial
+515000		chloramphenicol toxicity
+520000		maternally-inherited diabetes and deafness
+550500		myoglobinuria, recurrent
+551200		nephropathy, chronic tubulointerstitial
+553000		oncocytic neoplasm
+556500		Parkinson disease, mitochondrial
+560000		proximal tubulopathy-diabetes mellitus-cerebellar ataxia syndrome
+598500		Wolfram syndrome, mitochondrial form
+600080		familial chronic myelocytic leukemia-like syndrome
+600082		benign prostatic hyperplasia
+600084		macrocytosis, familial
+600089		pancreatic beta cell agenesis with neonatal diabetes mellitus
+600093		spondyloepiphyseal dysplasia tarda with characteristic facies
+600166		hyperparathyroidism, primary, caused by water clear cell hyperplasia
+600171		gonadal agenesis
+600209		exostoses, multiple, type III
+600257		chromosome 8Q12.1-q21.2 deletion syndrome
+600332		rippling muscle disease 1
+600333		motor neuron disease with dementia and ophthalmoplegia
+600335		succinic acidemia
+600343		parotid salivary glands, polycystic dysgenetic disease of
+600351		enteropathy, familial, with villous edema and immunoglobulin G2 deficiency
+600356		pachydermodactyly, familial
+600360		recessive aplasia cutis congenita of limbs
+600416		muscular dystrophy, scapulohumeral
+600419		angiokeratoma corporis diffusum with arteriovenous fistulas
+600458		adenomyosis
+600510		pigment dispersion syndrome
+600546		intrauterine growth retardation with increased mitomycin c sensitivity
+600593		craniosynostosis, Adelaide type
+600598		setting-Sun phenomenon, familial benign
+600631		enuresis, nocturnal, 1
+600668		chondrocalcinosis 1
+600669		idiopathic generalized epilepsy
+600670		varicella, severe recurrent
+600771		dwarfism, familial, with muscle spasms
+600801		isoproterenol-mediated vasodilatation
+600808		nocturnal enuresis, 2
+600851		mitochondrial import-stimulating factor
+600903		Wiskott-Aldrich syndrome, autosomal dominant form
+600906		ectodermal dysplasia with impaired intellectual development and syndactyly
+600907		enamel hypoplasia, cataracts, and aqueductal stenosis
+600975		glaucoma 3, primary infantile, B
+600989		infundibulopelvic stenosis-multicystic kidney syndrome
+601004		portal vein, cavernous transformation of
+601016		midline malformations, multiple, with limb abnormalities and hypopituitarism
+601039		ichthyosis-impaired intellectual developmental syndrome with large keratohyalin granules in the skin
+601086		laterality defects, autosomal dominant
+601161		trisomy 18-like syndrome
+601170		muscular dystrophy, congenital, with severe central nervous system atrophy and absence of large myelinated fibers
+601223		neuronal intestinal dysplasia, type B
+601230		dermatitis herpetiformis, familial
+601308		myeloid tumor suppressor
+601315		epithelial basolateral chloride conductance regulator, rabbit, homolog of
+601319		odontomicronychial dysplasia
+601341		atrophia maculosa varioliformis cutis, familial
+601344		spinal dysplasia, Anhalt type
+601346		Martinez-Frias syndrome
+601347		myelodysplasia, immunodeficiency, facial dysmorphism, short stature, and psychomotor delay
+601348		ectrodactyly of lower limbs, congenital heart defect, and micrognathia
+601357		amelia cleft lip palate hydrocephalus iris coloboma
+601372		chorea, remitting, with nystagmus and cataract
+601375		hidrotic ectodermal dysplasia, Christianson-Fourie type
+601376		lethal chondrodysplasia, Seller type
+601389		cervical ribs, Sprengel anomaly, anal atresia, and urethral obstruction
+601420		microcephaly, corpus callosum dysgenesis, and cleft lip/palate
+601466		patent ductus venosus
+601477		ribbing disease
+601537		microcephaly, retinitis pigmentosa, and sutural cataract
+601549		alacrima, congenital, autosomal recessive
 601550	SLC4A1	
 601551	SLC4A1	
+601561		dyssegmental dysplasia-glaucoma syndrome
+601608		spastic paraplegia and Evans syndrome
+601616		iris pigment epithelium anomalies
+601676		acute insulin response
+601682		glaucoma type 1C
+601700		sebaceous gland hyperplasia, familial presenile
+601701		tricho-oculo-dermo-vertebral syndrome
+601708		superior transverse scapular ligament, calcification of, familial
+601759		preaxial hallucal polydactyly
+601764		benign familial neonatal-infantile seizures 1
 601800	TYR	
+601809		Spondylospinal thoracic dysostosis
+601811		premature aging syndrome, Okamoto type
 601816	UGT1A1	
+601876		sperm-specific antigen 1
 601884	LRP5	
+601976		otofacioosseous-gonadal syndrome
+601992		Friedreich ataxia 2
+602068		leishmaniasis, tegumentary, susceptibility to
+602071		broad terminal phalanges, familial
+602085		polydactyly, postaxial, type A2
+602114		nephropathy, progressive tubulointerstitial, with cholestatic liver disease
+602124		torsion dystonia 7
+602196		Pierre Robin sequence with pectus excavatum and rib and scapular anomalies
+602199		medium chain 3-ketoacyl-Coa thiolase deficiency
+602200		ventriculomegaly with defects of the radius and kidney
+602247		xanthomatosis, susceptibility to
+602249		progeroid facial appearance with hand anomalies
+602252		mitochondrial intermembrane space protein Tim12, yeast, homolog of
+602340		sensorineural hearing loss, retinal pigment epithelium lesions, discolored teeth
+602418		Weyers ulnar ray/oligodactyly syndrome
+602472		creases, infra-auricular cutaneous, with tall stature and advanced bone age
+602475		ossification of the posterior longitudinal ligament of the spine
+602497		chondrodysplasia punctata, brachytelephalangic, autosomal
+602511		pseudoacromegaly with severe insulin resistance
+602551		jejunal atresia with renal adysplasia
+602554		torsion dystonia with onset in infancy
+602555		microcephaly, macrotia, and impaired intellectual development
+602556		facial dysmorphism, cleft palate, hearing loss, and camptodactyly
+602561		brachydactyly, intraventricular septal defect, and deafness
+602564		emphysema, congenital, with deafness, penoscrotal web, and intellectual developmental disorder
+602596		pancreatic lymphoma, familial
+602611		spondyloepiphyseal dysplasia with coronal craniosynostosis, cataracts, cleft palate, and impaired intellectual development
+602613		skeletal dysplasia and progressive central nervous system degeneration, lethal
+602685		intellectual developmental disorder with spasticity and pigmentary tapetoretinal degeneration
+603003		bile duct cyst
+603040		tumor suppressor gene on chromosome 11
+603047		astigmatism
+603117		spastic paraplegia, optic atrophy, microcephaly, and 10Y sex reversal
+603119		apraxia of eyelid opening
+603133		dislocated elbows, bowed tibias, scoliosis, deafness, cataract, microcephaly, and impaired intellectual development
+603165		atopic eczema
+603174		hyperhomocysteinemia
+603323		muscular dystrophy, congenital, with cerebellar atrophy
+603376		long chain fatty acids, defect in transport of
+603386		thyroid carcinoma, nonmedullary, with or without cell oxyphilia
+603388		Graves disease, susceptibility to, 2
+603389		Osebold skeletal dysplasia/osteolysis syndrome
+603393		osteosclerotic chondrodysplasia, lethal, with intracellular inclusions
+603394		microcephaly, severe, with skeletal anomalies including posterior rib-Gap defects
+603396		Tonoki syndrome
+603439		expansile bone lesions
+603446		Oroacral syndrome, Verloes-Koulischer type
+603529		Dyserythropoiesis, congenital, with ultrastructurally normal erythroblast heterochromatin
+603572		microcephaly, facial abnormalities, micromelia, and impaired intellectual development
+603587		follicular atrophoderma, perioral pigmented, with milia and epidermoid cysts
+603588		parotitis, juvenile recurrent
+603589		facial dysmorphism, selective tooth agenesis, and choroid calcification
+603595		craniosynostosis with ectopia lentis
+603600		osteoma of cranial vault, familial
+603641		neuroendocrine carcinoma of salivary glands, sensorineural hearing loss, and enamel hypoplasia
+603642		atrial septal defect, secundum, with various cardiac and Noncardiac defects
+603643		situs inversus totalis with cystic dysplasia of kidneys and pancreas
+603656		exostosis, Dupuytren subungual
+603669		eccrine syringofibroadenomatosis with eyelid abnormalities
+603670		blue nevi, familial multiple
+603740		Acrodysplasia with ossification abnormalities, short stature, and fibular hypoplasia
+603744		papillary thyroid Microcarcinoma
+603794		hydroa vacciniforme, familial
+603802		microcephaly with simplified gyral pattern
+603806		urinary tract infections, recurrent, susceptibility to
+603828		brittle bone disorder
+603918		hypertension, essential, susceptibility to, 1
+604154		Alzheimer disease without neurofibrillary tangles
+604172		Caronte
+604183		cholesteatoma, congenital
+604201		hepatic fibrosis, severe, susceptibility to, due to Schistosoma mansoni infection
+604211		Hirschsprung disease with heart defects, laryngeal anomalies, and preaxial polydactyly
+604257		camera-Marugo-Cohen syndrome
+604291		Ascaris lumbricoides infection, susceptibility to
+604315		anemia, congenital hypoplastic, with multiple congenital anomalies/impaired intellectual development syndrome
+604324		adult acne
+604329		hypertension, essential, susceptibility to, 2
+604335		complex regional pain syndrome type 1
+604363		myoclonic epilepsy, congenital deafness, macular dystrophy, and psychiatric disorders
+604380		ulnar ray dysgenesis with postaxial polydactyly and renal cystic dysplasia
+604382		lissencephaly, familial, with cleft palate and cerebellar hypoplasia
+604451		infundibulocystic basal cell carcinoma
+604690		growth and developintellectual disability, ocular ptosis, cardiac defect, and anal atresia
+604771		polycystic bone disease
+604830		mandibulofacial dysostosis syndrome, Bauru type
+604855		hyaluronan metabolism, defect 1N
+605026		diabetes mellitus, congenital autoimmune
+605028		low density lipoprotein cholesterol, mild elevation of
+605040		clavicular hypoplasia, zygomatic arch hypoplasia, and micrognathia
+605055		Alzheimer disease, familial early-onset, with coexisting amyloid and prion pathology
+605105		early response to neural induction gene
+605244		Carney complex type 2
+605321		frontoocular syndrome
+605388		cerebral palsy, ataxic, autosomal recessive
+605400		fibromatosis, gingival, with hypertrichosis and impaired intellectual development
 605429	METTL13	
+605463		radiation sensitivity/chromosome instability syndrome, autosomal dominant
+605552		metabolic syndrome X
+605572		abdominal obesity-metabolic syndrome quantitative trait locus 2
+605618		tetralogy of fallot syndrome, autosomal recessive
+605672		cerebellar ataxia and hypergonadotropic hypogonadism
+605738		microphthalmia with coloboma 2
+605746		anisomastia
+605756		ovarian dysgenesis, hypergonadotropic, with short stature and recurrent metabolic acidosis
+605838		baby rattle pelvis dysplasia
+605841		narcolepsy 2, susceptibility to
+605856		short stature, impaired intellectual development, callosal agenesis, heminasal hypoplasia, microphthalmia, and atypical clefting
+605935		arthropathy, erosive
+605944		liver fibrocystic disease and polydactyly
+605945		crumpled helices and small mouth
+606049		acromegaloid features, overgrowth, cleft palate, and hernia
+606082		goiter, multinodular 3
+606156		Sener syndrome
+606174		baculum, congenital absence of
+606175		carnitine acetyltransferase deficiency
+606177		pars planitis
+606183		laryngeal abductor paralysis with cerebellar ataxia and motor neuropathy
+606190		radiation-induced meningioma
+606242		intellectual disability, microcephaly, growth retardation, joint contractures, and facial dysmorphism
+606349		pathological gambling
+606527		Megarbane syndrome
+606528		homozygous 11P15-p14 deletion syndrome
+606529		craniosynostosis syndrome, autosomal recessive
+606752		acute hemorrhagic leukoencephalitis
+606787		peripheral arterial occlusive disease 1
+606788		anorexia nervosa, susceptibility to, 1
+606799		stroke, susceptibility to, 1
+606840		parasomnia, sleep bruxism type
+606842		Cardioneuromyopathy with hyaline masses and nemaline rods
+606851		Cree impaired intellectual development syndrome
+606894		duodenojejunal atresia with volvulus, absent dorsal mesentery, and absent superior mesenteric artery
+606895		symphalangism, distal, with microdontia, dental pulp stones, and narrowed zygomatic arch
+606984		familial hyperreninemic hypoaldosteronism type 2
+607004		brachydactyly type A1B
+607085		myasthenia gravis with thymus hyperplasia
+607132		laryngeal atresia, encephalocele, and limb deformities
+607140		angioid streaks
+607197		hearing loss, autosomal recessive
+607221		epilepsy, partial, with pericentral spikes
 607276	ADRB1	
+607279		systemic lupus erythematosus with hemolytic anemia, susceptibility to, 1
+607324		polydactyly, postaxial, type A3
+607329		hypertension, essential, susceptibility to, 3
+607395		streptococcus, group A, severity of infection by
+607411		PDA1
 607447	UCP2	
 607457	AQP3	
 607486	CR1	
+607499		bulimia nervosa, susceptibility to, 1
+607501		migraine without aura, susceptibility to, 4
+607504		headache associated with sexual activity
 607514	FFAR4	
+607540		secretory diarrhea, myopathy, and deafness
+607565		spastic paraplegia, ataxia, and impaired intellectual development
+607578		breath-holding Spells
+607592		prostate cancer aggressiveness quantitative trait locus on chromosome 19
+607597		microphthalmia with cyst, bilateral facial clefts, and limb anomalies
+607600		epidermolysis bullosa simplex superficialis
+607674		cataract, congenital, with mental impairment and dentate gyrus atrophy
+607853		panic disorder 2
+607872		chromosome 1p36 deletion syndrome
+607893		ovarian cancer, susceptibility to, 1
+607949		Mycobacterium tuberculosis, susceptibility to, 1
+607965		systemic lupus erythematosus with nephritis, susceptibility to, 1
+607966		systemic lupus erythematosus with nephritis, susceptibility to, 2
+607967		systemic lupus erythematosus with nephritis, susceptibility to, 3
+608026		hypertensive nephropathy
+608028		Thai symphalangism syndrome
+608063		bile and pancreatic ducts, complete absence of
+608098		heterotopia, periventricular, associated with chromosome 5P anomalies
+608158		CoQ-responsive OXPHOS deficiency
+608223		aspirin resistance
+608251		specific phobia
+608257		mandibulofacial dysostosis with ptosis, autosomal dominant
+608278		growth failure, microcephaly, impaired intellectual development, cataracts, large joint contractures, osteoporosis, cortical dysplasia, and cerebellar atrophy
+608279		craniosynostosis with ocular abnormalities and hallucal defects
+608281		scimitar anomaly, multiple cardiac malformations, and craniofacial and central nervous system abnormalities
+608345		nystagmus 3, congenital, autosomal dominant
+608445		speech-sound disorder
+608484		congenital corneal opacities, cornea guttata, and corectopia
+608509		alopecia universalis congenita, 10Y gonadal dysgenesis, and laryngomalacia
+608518		orofaciodigital syndrome VII
+608520		major depressive disorder 1
+608526		periodontitis, aggressive, 2
+608557		myocardial infarction, susceptibility to, 2
+608562		polydactyly, postaxial, type A4
+608585		brachial palsy, familial congenital
 608622	KCNMB1	
+608624		midface hypoplasia, obesity, developmental delay, and neonatal hypotonia
+608631		asperger syndrome, susceptibility to, 2
+608638		asperger syndrome, susceptibility to, 1
+608691		major depressive disorder 2
+608695		glaucoma 1, open angle, J
+608696		glaucoma 1, open angle, K
+608720		neuropathy, hereditary sensory and autonomic, adult-onset, with anosmia
+608742		hypertension, essential, susceptibility to, 4
+608763		Ehlers-Danlos syndrome, Beasley-Cohen type
+608781		asperger syndrome, susceptibility to, 3
+608809		leukoencephalopathy, arthritis, colitis, and hypogammaglobulinema
+608814		lateral semicircular canal malformation, familial, with external and middle ear abnormalities
+608816		myoclonic epilepsy, juvenile, susceptibility to, 3
+608831		restless legs syndrome, susceptibility to, 2
+608935		lung cancer susceptibility 1
+609008		marfanoid habitus with situs inversus
+609021		peripheral cone dystrophy
 609027	CD44	
+609037		intellectual developmental disorder with optic atrophy, facial dysmorphism, microcephaly, and short stature
+609047		skeletal dysplasia, rhizomelic, with retinitis pigmentosa
 609070	EGLN1	
+609164		umbilicus, familial flat
+609179		migraine with aura, susceptibility to, 7
+609222		dandy-walker malformation with occipital cephalocele, autosomal dominant
+609223		spondyloepiphyseal dysplasia tarda, autosomal recessive, Leroy-Spranger type
+609250		hypotrichosis, progressive patterned scalp, with wiry hair, onycholysis, and cleft lip/palate
+609289		syncope, familial vasovagal
+609334		chromosome 18 pericentric inversion
+609345		Cerebrorenodigital syndrome
+609363		colloid cysts of third ventricle
+609428		Tukel syndrome
+609438		intellectual developmental disorder with keratoconus, febrile seizures, and sinoatrial block
+609454		supranuclear palsy, progressive, 2
+609466		cleft palate, midfacial hypoplasia, triangular facies, and sensorineural hearing loss
+609469		nephropathy, progressive, with deafness
+609500		myopathy, autophagic vacuolar, infantile-onset
+609515		iridogoniodysgenesis and skeletal anomalies
 609535	CYP2C19	
+609537		lipomyelomeningocele
+609572		photoparoxysmal response 2
+609573		photoparoxysmal response 3
+609612		fibrosis of extraocular muscles, congenital, with synergistic divergence
+609616		spondylomegaepiphyseal dysplasia with upper limb mesomelia, punctate calcifications, and deafness
+609629		visceral neuropathy, familial, 3, autosomal dominant
+609630		leukemia, chronic lymphocytic, susceptibility to, 1
+609643		Nguyen syndrome
+609649		trichilemmal cyst
+609654		short stature and Facioauriculothoracic malformations
+609670		migraine with aura, susceptibility to, 9
+609782		aortic aneurysm, familial abdominal, 2
+609808		hamartoma, Precalcaneal congenital fibrolipomatous
+609817		vasculitis, lymphocytic, cutaneous small vessel
+609944		ectodermal dysplasia, sensorineural hearing loss, and distinctive facial features
+609945		brachyphalangy, polydactyly, and tibial aplasia/hypoplasia
+609954		asperger syndrome, susceptibility to, 4
+609985		panic disorder 3
+609989		metaphyseal chondrodysplasia with cone-shaped epiphyses, normal hair, and normal hands
+609990		trichoscyphodysplasia
+610001		arthrogryposis multiplex with deafness, inguinal hernias, and early death
+610023		brachydactyly, coloboma, and anterior segment dysgenesis
+610064		opioid dependence, susceptibility to, 1
+610136		Devriendt syndrome
+610170		kyphoscoliosis 1
+610247		esophagitis, eosinophilic, 1
+610260		pyloric stenosis, infantile hypertrophic, 2
+610261		hypertension, essential, susceptibility to, 5
+610262		hypertension, essential, susceptibility to, 6
+610319		rhizomelic dysplasia, scoliosis, and retinitis pigmentosa
+610338		right pulmonary artery, anomalous origin of, familial
+610382		prosopagnosia, hereditary
+610420		preauricular tag, isolated, autosomal dominant, 1
+610430		macroglobulinemia, Waldenstrom, 2
+610438		restless legs syndrome, susceptibility to, 3
+610439		restless legs syndrome, susceptibility to, 4
+610441		testicular microlithiasis
+610535		glaucoma 1, open angle, M
+610655		hereditary hemorrhagic telangiectasia type 4
+610680		holoprosencephaly, recurrent infections, and monocytosis
+610685		split-hand/foot malformation with long bone deficiency 2
+610744		iris pattern
+610753		alopecia areata 2
 610762	SCARB1	
+610797		epiphyseal dysplasia, Baumann type
+610830		Polyosteolysis-hyperostosis syndrome
+610871		Sakoda complex
+610898		supranuclear palsy, progressive, 3
+610948		hypertension, essential, susceptibility to, 7
+611014		hypertension, essential, susceptibility to, 8
+611046		Mycobacterium tuberculosis, susceptibility to, 2
+611147		paroxysmal nonkinesigenic dyskinesia 2
+611185		restless legs syndrome, susceptibility to, 6
+611242		restless legs syndrome, susceptibility to, 5
+611274		glaucoma 1, open angle, N
+611284		dystonia, focal, task-specific
+611308		persistent hyperplastic primary vitreous, autosomal dominant
+611364		myoclonic epilepsy, juvenile, susceptibility to, 4
+611381		susceptibility to visceral leishmaniasis, 2
+611382		susceptibility to visceral leishmaniasis, 3
+611426		Tented eyebrows
+611555		renal tubular acidosis, distal, with nephrocalcinosis, short stature, impaired intellectual development, and distinctive facies
+611634		familial febrile seizures 9
+611650		peripapillary atrophy, beta type
 611664	KITLG	
+611694		dystonia with cerebellar atrophy
+611702		spondylometaphyseal dysplasia, East African type
 611724	IRF4	
+611733		Dauwerse-Peters syndrome
 611742	ASIP	
+611808		tremor, hereditary essential, and idiopathic normal pressure hydrocephalus
 611862	ACKR1	
+611886		mesomelic dysplasia, camera type
+611891		aortic aneurysm, familial abdominal, 3
+611961		Stevenson-Carey syndrome
+611962		Hunter-Macdonald syndrome
+612017		pyloric stenosis, infantile hypertrophic, 3
 612042	RNF212	
 612052	CHRNA3 CHRNA5	
+612089		hypophosphatemic rickets and hyperparathyroidism
+612097		deafness, unilateral, with delayed endolymphatic hydrops
+612099		trichoepithelioma, multiple familial, 2
+612198		diastasis recti and weakness of the linea alba
 612267	TPCN2	
+612345		chromosome 2q31.2 deletion syndrome
+612348		thrombophilia, familial, due to decreased release of tissue plasminogen activator
 612362	PCSK1	
+612417		narcolepsy 4, susceptibility to
+612421		alopecia, androgenetic, 3
+612447		skeletal defects, genital hypoplasia, and impaired intellectual development
+612448		age-related hearing impairment 1
+612469		Wilms tumor, aniridia, genitourinary anomalies, intellectual disability, and obesity syndrome
+612525		pyloric stenosis, infantile hypertrophic, 5
 612542	FUT2	
+612557		leukemia, chronic lymphocytic, susceptibility to, 3
+612558		leukemia, chronic lymphocytic, susceptibility to, 4
+612559		leukemia, chronic lymphocytic, susceptibility to, 5
 612560	UGT2B17	
+612571		lung cancer susceptibility 3
+612576		chromosome 17P13.3, telomeric, duplication syndrome
+612593		lung cancer susceptibility 4
 612630	EDAR	
+612731		faciocardiomelic syndrome
+612777		hypotonia, seizures, and precocious puberty
+612785		Megarbane-Jalkh syndrome
 612797	LIPC	
+612843		keratosis follicularis spinulosa decalvans, autosomal dominant
+612851		narcolepsy 5, susceptibility to
+612853		restless legs syndrome, susceptibility to, 7
+612881		chromosome 5Q14.3 deletion syndrome, distal
+612917		Giacheti syndrome
+612929		Mycobacterium tuberculosis, susceptibility to, 3
+612947		microcephaly, growth retardation, cataract, hearing loss, and unusual appearance
+612948		Stargardt macular degeneration, absent or hypoplastic corpus callosum, impaired intellectual development, and dysmorphic facial features
+612976		age-related hearing impairment 2
+613007		primary biliary cholangitis 2
+613008		primary biliary cholangitis 3
+613024		follicular lymphoma, susceptibility to, 1
+613026		chromosome 19q13.11 deletion syndrome, distal
+613035		hearing loss, noise-induced, susceptibility to
+613067		leukemia, acute lymphocytic, susceptibility to, 2
+613085		glaucoma 3, primary congenital, C
+613088		pelvic organ prolapse, susceptibility to, 2
 613098	MC1R	
+613106		vertigo, benign recurrent, 2
+613124		hydrops fetalis, nonimmune, with gracile bones and dysmorphic features
+613144		choroidal dystrophy, central areolar, 3
+613241		Pseudopili annulati
+613282		NAFLD1
+613290		hearing loss, cisplatin-induced, susceptibility to
+613318		Miyoshi muscular dystrophy 2
+613340		epilepsy, hot water, 2
+613387		fatty liver disease, nonalcoholic, susceptibility to, 2
+613412		esophagitis, eosinophilic, 2
 613418	MIR2861	
 613463	GCKR	
+613488		myxoid liposarcoma
 613508	TRPV4	
+613530		autosomal dominant limb-girdle muscular dystrophy type 1H
+613544		chromosome 6q11-q14 deletion syndrome
+613564		chromosome 2p12-p11.2 deletion syndrome
 613589	SORT1	
+613601		early repolarization associated with ventricular fibrillation
+613603		chromosome 4Q32.1-q32.2 triplication syndrome
+613606		forsythe-wakeling syndrome
+613623		agenesis of the corpus callosum and congenital lymphedema
+613627		brachydactyly, type A1, with short stature, scoliosis, microcephaly, ptosis, hearing loss, and intellectual disability
+613628		odontoid hypoplasia
+613636		tuberculin skin test reactivity, absence of
+613700		supernumerary der(22)t(8;22) syndrome
+613776		chromosome 17p13.1 deletion syndrome
 613793	CD55	
+613913		lipodystrophy, partial, acquired, with low complement component c3, with or without glomerulonephritis
+613938		parasomnia, sleepwalking type
+614044		trypsinogen deficiency
+614101		plasma fibronectin deficiency
+614103		Lipedema
+614210		lung cancer susceptibility 5
+614220		primary biliary cholangitis 4
+614221		primary biliary cholangitis 5
+614223		narcolepsy 6, susceptibility to
+614294		chromosome 15q25 deletion syndrome
+614332		chromosome 2p16.3 deletion syndrome
 614374	C4A	
+614375		aortic aneurysm, familial abdominal, 4
 614401	MDM2	
 614411	AQP7	
 614419	GOT1	
 614490	ABCG2	
+614520		encephalomyopathy, mitochondrial, due to voltage-dependent anion channel deficiency
 614546	CYP2B6	
+614590		podoconiosis, susceptibility to
+614670		peripartum cardiomyopathy, susceptibility to
+614684		hypertelorism and other facial dysmorphism, brachydactyly, genital abnormalities, impaired intellectual development, and recurrent inflammatory episodes
 614689	IL6R	
 614745	SEMA7A	
 614752	IL6R	
+614826		nystagmus 7, congenital, autosomal dominant
+614836		human herpesvirus 8, susceptibility to
+614936		palmoplantar keratoderma, punctate type ib
 615018	B4GALNT2	
 615021	B3GALNT1	
 615082	OR2J3	
+615197		restless legs syndrome, susceptibility to, 8
 615221	WNT1	
+615236		microcephaly-intellectual disability-phalangeal and neurological anomalies syndrome
 615264	SMIM1	
 615311	LGR4	
+615371		pulmonary hypertension, neonatal, susceptibility to
+615538		chromosome 22q13 duplication syndrome
 615602	WWC1	
+615619		cholangiocarcinoma, susceptibility to
+615668		chromosome 5q12 deletion syndrome
 615749	C5	
+615835		chromosome 16 inversion, 0.45-Mb
 615881	ANGPTL4	
 616060	ART4	
 616089	GYPC	
 616093	ABO	
+616182		chronic mountain sickness, susceptibility to
+616407		Brown syndrome
+616902		chromosome 11p13 deletion syndrome, distal
+617219		chromosome 19q13.11 deletion syndrome, proximal
 617749	ACTN3	
+617953		hyperthyroxinemia, euthyroid, caused by generalized 5-prime-deiodinase deficiency
+617955		phenytoin toxicity
 617956	TAS2R16	
 617970	RHCE	
 617995	IMPDH2	
 618018	CYP2C8	
 618057	CES1	
 618079	LIMA1	
+618352		central centrifugal cicatricial alopecia
 618406	MC4R	
+618443		neurodevelopmental disorder with or without variable brain abnormalities; NEDBA
+618500		holoprosencephaly 12 with or without pancreatic agenesis
 618807	LPA	
 618983	FUT3	
 619030	PRKAG3	
+619033		Vissers-Bodmer syndrome
+619217		ENDOVE syndrome, limb-only type
+619343		chromosome 1p36 deletion syndrome, proximal
+619345		dysostosis multiplex, Ain-Naz type
+619400		visceral leiomyopathy, African degenerative
+619553		hearing loss, autosomal recessive 118, with cochlear aplasia
+619649		chromosome 16q12 duplication syndrome
+619701		Yoon-Bellen neurodevelopmental syndrome
 619812	PIGG	
+620058		familial apolipoprotein gene cluster deletion syndrome
 620116	HSD17B13	
+620195		obesity and hypopigmentation
 620207	PIEZO1	
+620378		Charcot-Marie-Tooth disease, dominant intermediate A
 620410	HMGCR	
+620454		congenital disorder of glycosylation, type IIaa
+620535		developmental delay, dysmorphic facies, and brain anomalies
+621061		leukodystrophy, demyelinating, adult-onset, autosomal dominant, atypical
+621150		neurodevelopmental disorder with thin corpus callosum, hypotonia, and absent language
+621230		follicular lymphoma, susceptibility to, 2
 621296	COMT	
 621420	ACE	
 621426	CYP2A6	
+621525		neurodegenerative disorder with cerebellar and caudate atrophy
 621699	SIT1	
 621707	GNAI2	
 621734	TBCE	

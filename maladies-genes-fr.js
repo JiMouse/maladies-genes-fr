@@ -7,7 +7,7 @@
  */
 let promesse = null;
 
-/** Charge la base une seule fois (≈ 0,8 Mo compressée). Un échec n'est pas mémorisé. */
+/** Charge la base une seule fois (≈ 1 Mo compressée). Un échec n'est pas mémorisé. */
 export function charger(url = new URL('./data/maladies-genes-fr.json', import.meta.url)) {
   promesse ||= fetch(url).then((r) => {
     if (!r.ok) throw new Error(`maladies-genes-fr : HTTP ${r.status}`);

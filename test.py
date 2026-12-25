@@ -16,6 +16,7 @@ CAS = [
     ('erreur Mondo corrigée', M['232240']['nom'], 'Glycogénose type Ic'),
     ('choix ambigu signalé', 'autres' in M['115700'], True),
     ('réserve', next(p['reserve'] for p in b['genes']['BRCA1'] if p['mim'] == '604370'), 'susceptibilité'),
+    ('MIM sans gène chez le NCBI', M['268000']['nom'], 'Rétinite pigmentaire'),
     ('chiffres romains', traduire('mitochondrial complex 2 deficiency, nuclear type 3', MODELES),
      'Déficit en complexe II mitochondrial, type nucléaire 3'),
     ('modèle appliqué à un nouveau numéro', traduire('retinitis pigmentosa 150', MODELES), 'Rétinite pigmentaire 150'),

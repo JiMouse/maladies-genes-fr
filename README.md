@@ -6,22 +6,22 @@ Base pré-calculée, utilisable depuis une page web, un script ou un tableur.
 | | |
 |---|---|
 | Gènes | 5 310, dont 5 125 avec au moins un phénotype OMIM et 185 connus d'Orphanet seulement |
-| Phénotypes MIM | 6 980 |
-| Noms français | 6 853 : 2 801 d'Orphanet, 4 052 traduits |
-| Définitions Orphanet | 5 174, dont 4 848 utilisables sans vérification du choix de la fiche |
+| Phénotypes MIM | 8 521, dont 1 542 sans gène dans les tables du NCBI |
+| Noms français | 8 394 : 3 813 d'Orphanet, 4 581 traduits |
+| Définitions Orphanet | 6 349, dont 6 002 utilisables sans vérification du choix de la fiche |
 | Versions | Orphanet 14/12/2026, Mondo 01/12/2026 |
 
-> **Les 4 052 noms traduits l'ont été par une IA et n'ont pas été relus par un généticien.**
+> **Les 4 581 noms traduits l'ont été par une IA et n'ont pas été relus par un généticien.**
 > Ils portent `source: "traduction"`. À relire avant de les reprendre dans un compte rendu.
 
 ## Fichiers
 
-- `data/maladies-genes-fr.json` : la base (4 Mo, 0,8 Mo compressée)
-- `data/maladies-genes-fr.tsv` : la même, une ligne par couple gène–maladie
+- `data/maladies-genes-fr.json` : la base (5 Mo, 1 Mo compressée)
+- `data/maladies-genes-fr.tsv` : une ligne par couple gène–maladie (donc sans les MIM sans gène)
 - `maladies-genes-fr.js` : module pour navigateur ou Node
 - `traductions/modeles.tsv` : traductions par modèle, `retinitis pigmentosa {}` → `rétinite pigmentaire {}`
 - `traductions/titres.tsv` : corrections et traductions pour un MIM précis
-- `traductions/a_traduire.tsv` : MIM sans nom français (127, surtout groupes sanguins et traits non pathologiques)
+- `traductions/a_traduire.tsv` : MIM sans nom français (1 588, dont 1 461 sans gène connu et absents de la base ; les 127 autres sont surtout des groupes sanguins et des traits non pathologiques)
 
 ## Utilisation
 
@@ -71,7 +71,7 @@ Une nouvelle entrée d'une série connue est traduite d'office. Les autres arriv
 - **Ce ne sont pas les titres d'OMIM**, que leur licence ne permet pas de rediffuser librement. Les noms
   traduits partent des libellés de Mondo, qui diffèrent parfois du titre OMIM en vigueur. Les écarts
   repérés sont corrigés dans `titres.tsv` ; il peut en rester.
-- 1 806 phénotypes n'ont pas de définition : Orphanet ne couvre que les maladies rares et ne définit pas toutes ses fiches.
+- 2 172 phénotypes n'ont pas de définition : Orphanet ne couvre que les maladies rares et ne définit pas toutes ses fiches.
 - Aide à la rédaction, pas un dispositif médical : la conclusion reste au biologiste.
 
 ## Sources et licences

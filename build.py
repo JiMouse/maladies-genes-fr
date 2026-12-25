@@ -125,17 +125,20 @@ def lire_genes_ncbi():
 
 
 def lire_phenotypes():
-    """MIM de phénotype -> gènes, et réserve éventuelle (tables publiques du NCBI)."""
+    """MIM de phénotype -> gènes (liste vide si le NCBI n'en relie aucun), et réserve éventuelle."""
     genes, note = collections.defaultdict(list), {}
     with open(SRC / 'mim2gene_medgen', encoding='utf-8') as f:
         for l in f:
             if l.startswith('#'):
                 continue
             mim, gid, typ, _, _, com = l.rstrip('\n').split('\t')[:6]
-            if typ != 'phenotype' or gid == '-':
+            if typ != 'phenotype':
                 continue
-            if gid not in genes[mim]:
-                genes[mim].append(gid)
+            liste = genes[mim]
+            if gid == '-':
+                continue
+            if gid not in liste:
+                liste.append(gid)
             r = ('non-maladie' if 'nondisease' in com else 'lien incertain' if 'question' in com
                  else 'susceptibilité' if 'susceptibility' in com else 'modificateur' if 'modifier' in com else None)
             if r:
@@ -252,7 +255,10 @@ def construire():
             nom = traduire(en_nom, modeles) if en_nom else None
             source = 'traduction' if nom else None
         if not nom:
-            a_traduire.append((mim, ' '.join(s for s, _ in connus), en_nom or ''))
+            if gids or en_nom:
+                a_traduire.append((mim, ' '.join(s for s, _ in connus), en_nom or ''))
+            if not gids:
+                continue  # ni gène ni nom français : rien à apporter
         # Définition : fiche équivalente, sinon plus large, sinon plus étroite (relation NTBT).
         choix = next(((c, r) for c, r in rs if fr[c]['def']), rs[0] if rs else None)
         # Plusieurs fiches de même relation et rien dans les noms pour trancher : à vérifier.
@@ -327,6 +333,7 @@ if __name__ == '__main__':
     base, reste = construire()
     ecrire(base, reste)
     m = base['maladies'].values()
-    print(f"{len(base['genes'])} gènes, {len(m)} phénotypes MIM ; noms :",
+    relies = {p['mim'] for v in base['genes'].values() for p in v if 'mim' in p}
+    print(f"{len(base['genes'])} gènes, {len(m)} phénotypes MIM dont {len(set(base['maladies']) - relies)} sans gène ; noms :",
           dict(collections.Counter(x.get('source', 'sans nom') for x in m)))
     print(f"Sans nom français : {len(reste)} (traductions/a_traduire.tsv)")
